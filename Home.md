@@ -28,13 +28,13 @@ Java es un lenguaje de programación de alto nivel ampliamente utilizado en el d
 
 ## Configuración del Entorno de Desarrollo
 
-Paso 1: Instalación del Kit de Desarrollo de Java (JDK)
+**Paso 1**: Instalación del Kit de Desarrollo de Java (JDK)
 
 Para comenzar a programar en Java, primero debes instalar el Kit de Desarrollo de Java (JDK). El JDK contiene las herramientas necesarias, como el compilador, para escribir y ejecutar programas Java.
 
 Puedes descargar el JDK desde el sitio web oficial de Oracle o utilizar alternativas como OpenJDK, que es una implementación de código abierto del JDK.
 
-Paso 2: Configuración de las Variables de Entorno
+**Paso 2**: Configuración de las Variables de Entorno
 
 Después de instalar el JDK, debes configurar las variables de entorno en tu sistema operativo. Esto permitirá que el sistema sepa dónde encontrar las herramientas de desarrollo de Java.
 
@@ -42,27 +42,52 @@ JAVA_HOME: Debes configurar esta variable para que apunte al directorio raíz de
 
 `PATH`: Debes agregar la ruta al directorio bin del JDK a la variable PATH. Esto permitirá que puedas ejecutar comandos como javac y java desde cualquier ubicación en tu sistema.
 
-Paso 3: Instalación de un Entorno de Desarrollo Integrado (IDE)
+**Paso 3**: Instalación de un Entorno de Desarrollo Integrado (IDE)
 Aunque puedes escribir código Java en un editor de texto simple, es recomendable utilizar un Entorno de Desarrollo Integrado (IDE) para una experiencia de desarrollo más cómoda. Algunos IDE populares para Java incluyen `Eclipse`, `IntelliJ IDEA` y `NetBeans`.
 
-## ¡Empezando con Java!
+## Secciones
 
-Ahora que has configurado tu entorno de desarrollo, estás listo para comenzar a escribir código Java. Puedes seguir aprendiendo en las siguientes secciones de esta wiki:
+<!-- - [1. Introducción a Java](00-Introduccion-a-Java.md)
+- [2. Variables y Tipos de Datos](01-Variables-y-Tipos-de-Datos.md)
+- [3. Operadores](02-Operadores.md)
+- [4. Estructuras de Control](03-Estructuras-de-Control.md)
+- [5. Arreglos](04-Arreglos.md)
+- [6. Programación Orientada a Objetos](05-Programacion-Orientada-a-Objetos.md)
+- [7. Excepciones](06-Excepciones.md)
+- [8. Entrada y Salida](07-Entrada-y-Salida.md)
+- [9. Colecciones](08-Colecciones.md)
+- [10. Genéricos](09-Generics.md)
+- [11. Anotaciones](10-Anotaciones.md)
+- [12. Concurrencia](11-Concurrencia.md)
+- [13. Expresiones Lambda](12-Expresiones-Lambda.md)
+- [14. Streams](13-Streams.md) -->
 
-Sintaxis Básica de Java: Aprende sobre las variables, tipos de datos, operadores y más en Java.
+## Cheatsheets
 
-Control de Flujo: Descubre cómo controlar el flujo de ejecución en tus programas Java con estructuras condicionales y bucles.
+- [Operadores](/CS00-Operadores.md)
 
-Estructuras de Datos: Explora cómo trabajar con arrays, listas y otras estructuras de datos en Java.
+<!-- - [Java Cheat Sheet](https://www.javatpoint.com/java-cheat-sheet)
+- [Java Quick Reference](https://www.dummies.com/programming/java/java-quick-reference/)
+- [Java Quick Reference](https://www.tutorialspoint.com/java/java_quick_guide.htm)
+- [Java Quick Reference](https://www.cs.cmu.edu/~pattis/15-1XX/common/handouts/ascii.html)
 
-Programación Orientada a Objetos: Sumérgete en los conceptos de la programación orientada a objetos en Java.
+## Referencias
 
-Manejo de Excepciones: Aprende cómo gestionar situaciones excepcionales en tus programas.
+- [Java Tutorial](https://www.javatpoint.com/java-tutorial)
+- [Java on Wikipedia](https://en.wikipedia.org/wiki/Java_(programming_language))
+- [Java Programming Language](https://docs.oracle.com/javase/tutorial/java/index.html)
+- [Java Tutorials](https://docs.oracle.com/javase/tutorial/)
+- [Java Guides](https://www.javaguides.net/p/java-tutorial.html) -->
 
-Entrada/Salida y Archivos: Descubre cómo leer y escribir datos en archivos y en la entrada estándar.
+## IDEs
 
-Interfaces Gráficas: Explora la creación de aplicaciones Java con interfaces gráficas.
+- [Eclipse](https://www.eclipse.org/)
+- [IntelliJ IDEA](https://www.jetbrains.com/idea/)
+- [NetBeans](https://netbeans.org/)
+- [Visual Studio Code](https://code.visualstudio.com/)
+- [Visual Studio](https://visualstudio.microsoft.com/)
+- [Android Studio](https://developer.android.com/studio)
 
-Acceso a Bases de Datos: Aprende cómo interactuar con bases de datos utilizando JDBC.
+## Licencia
 
-Programación Avanzada: Sumérgete en conceptos avanzados como hilos, programación funcional y más.
+[MIT](https://choosealicense.com/licenses/mit/)
