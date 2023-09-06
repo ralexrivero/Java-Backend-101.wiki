@@ -64,7 +64,7 @@ Aunque puedes escribir código Java en un editor de texto simple, es recomendabl
 
 ## Cheatsheets
 
-- [Operadores](/CS00-Operadores.md)
+- [Operadores | CS00-Operadores.md]
 
 <!-- - [Java Cheat Sheet](https://www.javatpoint.com/java-cheat-sheet)
 - [Java Quick Reference](https://www.dummies.com/programming/java/java-quick-reference/)
