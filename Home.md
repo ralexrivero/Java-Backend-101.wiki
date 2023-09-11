@@ -14,6 +14,32 @@
 
 Java es un lenguaje de programación de alto nivel ampliamente utilizado en el desarrollo de aplicaciones de software. Fue creado por Sun Microsystems en 1995 y desde entonces ha ganado popularidad debido a su portabilidad y versatilidad. Java es conocido por su capacidad para funcionar en una variedad de plataformas, lo que significa que el código Java puede ejecutarse en diferentes sistemas operativos sin cambios significativos.
 
+### Beneficios de Java
+
+Algunos de los principales beneficios de Java son:
+
+- **Escribir una vez, ejecutar en cualquier lugar:** Java permite escribir código una vez y ejecutarlo en múltiples plataformas, lo que facilita la portabilidad de las aplicaciones. Esto es conocido como el principio *"Write Once, Run Anywhere"* (WORA).
+
+- **Desarrollo de soluciones orientadas a objetos:** Java es un lenguaje orientado a objetos que fomenta la creación de software modular y reutilizable.
+
+- **Sintaxis basada en C y C++:** Java adopta una sintaxis familiar para aquellos que tienen experiencia en lenguajes como `C` y `C++`, lo que facilita la transición.
+
+- **Amplia biblioteca estándar:** Java ofrece una amplia gama de bibliotecas incorporadas que simplifican el desarrollo de aplicaciones y mejoran la productividad.
+
+- **Seguridad:** Java se destaca por sus características de seguridad, lo que lo convierte en una opción sólida para aplicaciones críticas.
+
+- **Soporte para internacionalización:** Java ofrece soporte para el desarrollo de aplicaciones internacionales, lo que facilita la creación de software para audiencias globales.
+
+- **Alto rendimiento:** A pesar de su portabilidad, Java ofrece un alto rendimiento, lo que lo hace adecuado para una amplia variedad de aplicaciones.
+
+- **Uso gratuito:** Java se puede utilizar de forma gratuita, lo que lo hace accesible para desarrolladores y organizaciones de todos los tamaños.
+
+- **Comunidad activa:** Java cuenta con una comunidad activa de desarrolladores que contribuyen al continuo crecimiento y enriquecimiento del ecosistema Java.
+
+#### WORA
+
+[[WORA | 00-WORA.md]]
+
 ### Características Clave de Java
 
 **Orientado a Objetos**: Java es un lenguaje de programación orientado a objetos, lo que significa que se basa en la idea de objetos y clases. Los objetos son instancias de clases y se utilizan para modelar conceptos del mundo real.
@@ -47,6 +73,19 @@ Aunque puedes escribir código Java en un editor de texto simple, es recomendabl
 
 ## Secciones
 
+- [ Conectividad y Performance | 00-Conectividad_Performance.md]
+- [ Paquetes, sintaxis y librerias | 00-Paquetes_sintaxis_librerias.md]
+- [ WORA | 00-WORA.md]
+
+- [ Ediciones Java | 01-Java_Editions.md ]
+- [ Java EE | 01-Java_EE.md ]
+- [ Java SE | 01-Java_SE.md ]
+
+- <!-- Tipos de datos  -->
+- <!-- Variables  -->
+- <!-- Operadores  -->
+<!-- - [ Estructuras de Control | 03-Estructuras-de-Control.md ] -->
+- [Bucle for | 03-Bucle-for.md]
 <!-- - [1. Introducción a Java](00-Introduccion-a-Java.md)
 - [2. Variables y Tipos de Datos](01-Variables-y-Tipos-de-Datos.md)
 - [3. Operadores](02-Operadores.md)

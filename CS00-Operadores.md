@@ -62,5 +62,3 @@ Los operadores en Java son símbolos especiales que realizan operaciones en vari
 | Operador | Descripción               | Ejemplo                       |
 |----------|---------------------------|-------------------------------|
 | `cond ? expr1 : expr2` | Operador ternario | `a > b ? "Sí" : "No"` |
-
-Estos son los operadores más utilizados en Java. Puedes combinarlos para realizar operaciones más complejas. ¡Practica y experimenta con ellos para mejorar tus habilidades de programación en Java!
