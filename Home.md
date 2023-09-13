@@ -38,7 +38,7 @@ Algunos de los principales beneficios de Java son:
 
 #### WORA
 
-[[WORA | 00-WORA.md]]
+[[WORA | 00-WORA]]
 
 ### Características Clave de Java
 
@@ -73,37 +73,37 @@ Aunque puedes escribir código Java en un editor de texto simple, es recomendabl
 
 ## Secciones
 
-- [[ Conectividad y Performance | 00-Conectividad_Performance.md]]
-- [[ Paquetes, sintaxis y librerias | 00-Paquetes_sintaxis_librerias.md]]
-- [[ WORA | 00-WORA.md]]
+- [[ Conectividad y Performance | 00-Conectividad_performance]]
+- [[ Paquetes, sintaxis y librerias | 00-Paquetes_sintaxis_librerias]]
+- [[ WORA | 00-WORA]]
 
-- [[ Ediciones Java | 01-Java_Editions.md ]]
-- [[ Java EE | 01-Java_EE.md ]]
-- [[ Java SE | 01-Java_SE.md ]]
+- [[ Ediciones Java | 01-Java_Editions ]]
+- [[ Java EE | 01-Java_EE ]]
+- [[ Java SE | 01-Java_SE ]]
 
-- <!-- Tipos de datos  -->
-- <!-- Variables  -->
-- <!-- Operadores  -->
-<!-- - [ Estructuras de Control | 03-Estructuras-de-Control.md ] -->
-- [[Bucle for | 03-Bucle-for.md]]
-<!-- - [1. Introducción a Java](00-Introduccion-a-Java.md)
-- [2. Variables y Tipos de Datos](01-Variables-y-Tipos-de-Datos.md)
-- [3. Operadores](02-Operadores.md)
-- [4. Estructuras de Control](03-Estructuras-de-Control.md)
-- [5. Arreglos](04-Arreglos.md)
-- [6. Programación Orientada a Objetos](05-Programacion-Orientada-a-Objetos.md)
-- [7. Excepciones](06-Excepciones.md)
-- [8. Entrada y Salida](07-Entrada-y-Salida.md)
-- [9. Colecciones](08-Colecciones.md)
-- [10. Genéricos](09-Generics.md)
-- [11. Anotaciones](10-Anotaciones.md)
-- [12. Concurrencia](11-Concurrencia.md)
-- [13. Expresiones Lambda](12-Expresiones-Lambda.md)
-- [14. Streams](13-Streams.md) -->
+<!-- Tipos de datos  -->
+<!-- Variables  -->
+<!-- Operadores  -->
+- [[Bucle for | 03-Bucle_for]]
+<!-- - [ Estructuras de Control | 03-Estructuras-de-Control ] -->
+<!-- - [1. Introducción a Java](00-Introduccion-a-Java)
+- [2. Variables y Tipos de Datos](01-Variables-y-Tipos-de-Datos)
+- [3. Operadores](02-Operadores)
+- [4. Estructuras de Control](03-Estructuras-de-Control)
+- [5. Arreglos](04-Arreglos)
+- [6. Programación Orientada a Objetos](05-Programacion-Orientada-a-Objetos)
+- [7. Excepciones](06-Excepciones)
+- [8. Entrada y Salida](07-Entrada-y-Salida)
+- [9. Colecciones](08-Colecciones)
+- [10. Genéricos](09-Generics)
+- [11. Anotaciones](10-Anotaciones)
+- [12. Concurrencia](11-Concurrencia)
+- [13. Expresiones Lambda](12-Expresiones-Lambda)
+- [14. Streams](13-Streams) -->
 
 ## Cheatsheets
 
-- [Operadores | CS00-Operadores.md]
+- [Operadores | CS00-Operadores]
 
 <!-- - [Java Cheat Sheet](https://www.javatpoint.com/java-cheat-sheet)
 - [Java Quick Reference](https://www.dummies.com/programming/java/java-quick-reference/)
