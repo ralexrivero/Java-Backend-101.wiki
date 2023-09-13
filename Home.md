@@ -73,19 +73,19 @@ Aunque puedes escribir código Java en un editor de texto simple, es recomendabl
 
 ## Secciones
 
-- [ Conectividad y Performance | 00-Conectividad_Performance.md]
-- [ Paquetes, sintaxis y librerias | 00-Paquetes_sintaxis_librerias.md]
-- [ WORA | 00-WORA.md]
+- [[ Conectividad y Performance | 00-Conectividad_Performance.md]]
+- [[ Paquetes, sintaxis y librerias | 00-Paquetes_sintaxis_librerias.md]]
+- [[ WORA | 00-WORA.md]]
 
-- [ Ediciones Java | 01-Java_Editions.md ]
-- [ Java EE | 01-Java_EE.md ]
-- [ Java SE | 01-Java_SE.md ]
+- [[ Ediciones Java | 01-Java_Editions.md ]]
+- [[ Java EE | 01-Java_EE.md ]]
+- [[ Java SE | 01-Java_SE.md ]]
 
 - <!-- Tipos de datos  -->
 - <!-- Variables  -->
 - <!-- Operadores  -->
 <!-- - [ Estructuras de Control | 03-Estructuras-de-Control.md ] -->
-- [Bucle for | 03-Bucle-for.md]
+- [[Bucle for | 03-Bucle-for.md]]
 <!-- - [1. Introducción a Java](00-Introduccion-a-Java.md)
 - [2. Variables y Tipos de Datos](01-Variables-y-Tipos-de-Datos.md)
 - [3. Operadores](02-Operadores.md)
