@@ -104,7 +104,7 @@ Aunque puedes escribir código Java en un editor de texto simple, es recomendabl
 ## Cheatsheets
 
 - [Operadores | CS00-Operadores]
-- [[Arreglos y Cadenas | CS00-Arreglos-y-Cadenas]]
+- [[Arreglos y Cadenas | CS00-Arreglos_Cadenas]]
 
 <!-- - [Java Cheat Sheet](https://www.javatpoint.com/java-cheat-sheet)
 - [Java Quick Reference](https://www.dummies.com/programming/java/java-quick-reference/)
