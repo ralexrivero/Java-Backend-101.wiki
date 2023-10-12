@@ -119,6 +119,13 @@ Aunque puedes escribir código Java en un editor de texto simple, es recomendabl
 - [Java Tutorials](https://docs.oracle.com/javase/tutorial/)
 - [Java Guides](https://www.javaguides.net/p/java-tutorial.html) -->
 
+## Frontend
+
+- [[Introduccion|00-intro_es]]
+- [[HTML cheatsheet|00-HTML_CS_es]]
+- [[CSS cheatsheet|00-CSS_es]]
+
+
 ## IDEs
 
 - [Eclipse](https://www.eclipse.org/)
