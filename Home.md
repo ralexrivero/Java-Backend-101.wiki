@@ -125,6 +125,9 @@ Aunque puedes escribir código Java en un editor de texto simple, es recomendabl
 - [[HTML cheatsheet|00-HTML_CS_es]]
 - [[CSS cheatsheet|00-CSS_es]]
 
+## Proyecto final
+
+- [[ Guia del proyecto final | 12-Proyecto_final ]]
 
 ## IDEs
 
