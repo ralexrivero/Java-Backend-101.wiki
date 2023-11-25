@@ -111,14 +111,14 @@ Aunque puedes escribir código Java en un editor de texto simple, es recomendabl
 
 ## Servlets y JSP
 
-- [[ Introduccion a Servlets y JSP | 11-00-Intro_Servlets.md ]]
-- [[ Instalacion de Tomcat | 11-01-Tomcat_instalacion.md ]]
-- [[ El rol de JSP | 11-02-JSP_rol.md ]]
-- [[ Servlets | 11-03-Servlets.md ]]
-- [[ Servlets en Java EE | 11-04-Servlets_JavaEE.md ]]
-- [[ Aplicaciones web con Servlets y JSP | 11-05-Servlets_JSP.md ]]
-- [[ Gestion de dependencias con Maven | 11-06-gestion_dependencias.md ]]
-- [[ Configuracion web.xml | 11-07-configuracion_web_xml.md ]]
+- [[ Introduccion a Servlets y JSP | 11-00-Intro_Servlets ]]
+- [[ Instalacion de Tomcat | 11-01-Tomcat_instalacion ]]
+- [[ El rol de JSP | 11-02-JSP_rol ]]
+- [[ Servlets | 11-03-Servlets ]]
+- [[ Servlets en Java EE | 11-04-Servlets_JavaEE ]]
+- [[ Aplicaciones web con Servlets y JSP | 11-05-Servlets_JSP ]]
+- [[ Gestion de dependencias con Maven | 11-06-gestion_dependencias ]]
+- [[ Configuracion web.xml | 11-07-configuracion_web_xml ]]
 
 ## Proyecto final
 
