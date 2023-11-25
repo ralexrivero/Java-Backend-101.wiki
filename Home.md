@@ -81,32 +81,16 @@ Aunque puedes escribir código Java en un editor de texto simple, es recomendabl
 - [[ Java EE | 01-Java_EE ]]
 - [[ Java SE | 01-Java_SE ]]
 
-<!-- Tipos de datos  -->
-<!-- Variables  -->
-<!-- Operadores  -->
+
 - [[Bucle for | 03-Bucle_for]]
-<!-- - [ Estructuras de Control | 03-Estructuras-de-Control ] -->
-<!-- - [1. Introducción a Java](00-Introduccion-a-Java)
-- [2. Variables y Tipos de Datos](01-Variables-y-Tipos-de-Datos)
-- [3. Operadores](02-Operadores)
-- [4. Estructuras de Control](03-Estructuras-de-Control)
-- [5. Arreglos](04-Arreglos)
-- [6. Programación Orientada a Objetos](05-Programacion-Orientada-a-Objetos)
-- [7. Excepciones](06-Excepciones)
-- [8. Entrada y Salida](07-Entrada-y-Salida)
-- [9. Colecciones](08-Colecciones)
-- [10. Genéricos](09-Generics)
-- [11. Anotaciones](10-Anotaciones)
-- [12. Concurrencia](11-Concurrencia)
-- [13. Expresiones Lambda](12-Expresiones-Lambda)
-- [14. Streams](13-Streams) -->
+- [[ Packages | 07-packages.md ]]
 
 ## Cheatsheets
 
 - [[Operadores | CS00-Operadores]]
 - [[Arreglos y Cadenas | CS00-Arreglos_Cadenas]]
 
-<!-- - [Java Cheat Sheet](https://www.javatpoint.com/java-cheat-sheet)
+- [Java Cheat Sheet](https://www.javatpoint.com/java-cheat-sheet)
 - [Java Quick Reference](https://www.dummies.com/programming/java/java-quick-reference/)
 - [Java Quick Reference](https://www.tutorialspoint.com/java/java_quick_guide.htm)
 - [Java Quick Reference](https://www.cs.cmu.edu/~pattis/15-1XX/common/handouts/ascii.html)
@@ -117,13 +101,24 @@ Aunque puedes escribir código Java en un editor de texto simple, es recomendabl
 - [Java on Wikipedia](https://en.wikipedia.org/wiki/Java_(programming_language))
 - [Java Programming Language](https://docs.oracle.com/javase/tutorial/java/index.html)
 - [Java Tutorials](https://docs.oracle.com/javase/tutorial/)
-- [Java Guides](https://www.javaguides.net/p/java-tutorial.html) -->
+- [Java Guides](https://www.javaguides.net/p/java-tutorial.html)
 
 ## Frontend
 
 - [[Introduccion|00-intro_es]]
 - [[HTML cheatsheet|00-HTML_CS_es]]
 - [[CSS cheatsheet|00-CSS_es]]
+
+## Servlets y JSP
+
+- [[ Introduccion a Servlets y JSP | 11-00-Intro_Servlets.md ]]
+- [[ Instalacion de Tomcat | 11-01-Tomcat_instalacion.md ]]
+- [[ El rol de JSP | 11-02-JSP_rol.md ]]
+- [[ Servlets | 11-03-Servlets.md ]]
+- [[ Servlets en Java EE | 11-04-Servlets_JavaEE.md ]]
+- [[ Aplicaciones web con Servlets y JSP | 11-05-Servlets_JSP.md ]]
+- [[ Gestion de dependencias con Maven | 11-06-gestion_dependencias.md ]]
+- [[ Configuracion web.xml | 11-07-configuracion_web_xml.md ]]
 
 ## Proyecto final
 
