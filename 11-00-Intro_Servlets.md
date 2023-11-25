@@ -18,7 +18,7 @@
 
 ## 1. Introducción
 
-Bienvenidos a la introducción a **Servlets** y **JSP** en el desarrollo web Java. Este documento está diseñado para alumnos que tienen su primer contacto con Java y el desarrollo web. Aquí, aprenderemos los conceptos básicos de estas dos tecnologías clave en Java para el desarrollo de aplicaciones web.
+Aquí, aprenderemos los conceptos básicos de estas dos tecnologías clave en Java para el desarrollo de aplicaciones web.
 
 ---
 
