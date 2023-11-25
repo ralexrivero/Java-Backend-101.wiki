@@ -120,6 +120,11 @@ Aunque puedes escribir código Java en un editor de texto simple, es recomendabl
 - [[ Gestion de dependencias con Maven | 11-06-gestion_dependencias ]]
 - [[ Configuracion web.xml | 11-07-configuracion_web_xml ]]
 
+## Anexos
+
+- [XML | 0A-XML ]
+- [JSON | 0A-JSON ]
+
 ## Proyecto final
 
 - [[ Guia del proyecto final | 12-Proyecto_final ]]
