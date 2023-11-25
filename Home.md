@@ -122,8 +122,8 @@ Aunque puedes escribir código Java en un editor de texto simple, es recomendabl
 
 ## Anexos
 
-- [XML | 0A-XML ]
-- [JSON | 0A-JSON ]
+- [[ XML | 0A-XML ]]
+- [[ JSON | 0A-JSON ]]
 
 ## Proyecto final
 
