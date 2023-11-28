@@ -128,6 +128,7 @@ Aunque puedes escribir código Java en un editor de texto simple, es recomendabl
 ## Proyecto final
 
 - [[ Guia del proyecto final | 12-Proyecto_final ]]
+- [[ Tareas del proyecto | 12-tareas_del_proyecto ]]
 
 ## IDEs
 
